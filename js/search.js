@@ -66,10 +66,10 @@ const searchIndex = [
     keywords: "quick reference card cheat sheet shortcuts print printable"
   },
   {
-    title: "Family Sharing",
+    title: "Sharing & Legacy Wishes",
     url: "family-sharing.html",
-    description: "How Family Sharing works with Stuffolio. Share the app with up to 6 family members.",
-    keywords: "family sharing apple icloud members share"
+    description: "Share your Legacy Wishes with family through iCloud. Household sharing is not part of Stuffolio 1.0. The app is free; AI subscriptions are per person.",
+    keywords: "family sharing household legacy wishes apple icloud members share"
   },
   {
     title: "Privacy Policy",
