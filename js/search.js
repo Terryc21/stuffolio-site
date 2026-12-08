@@ -112,6 +112,12 @@ const searchIndex = [
     url: "features.html#legacy-wishes",
     description: "Document who should receive your belongings. Estate planning made simple.",
     keywords: "legacy wishes estate planning inheritance beneficiary recipient"
+  },
+  {
+    title: "For AI Builders",
+    url: "ai-builders.html",
+    description: "Free, open-source Claude Code skills for people building apps with AI coding tools.",
+    keywords: "ai builders claude code skills open source github developers bug echo prospector unforget carry-on crew chief prompter lexicon"
   }
 ];
 
